@@ -4,9 +4,8 @@ import Admin from "./pages/Admin";
 import Apply from "./pages/Apply";
 import Success from "./pages/Success";
 
-// ========================================
 // 메인 홈페이지
-// ========================================
+
 function Home() {
   return (
     <div>
@@ -144,9 +143,9 @@ function Home() {
   );
 }
 
-// ========================================
-// 전체 앱
-// ========================================
+
+// 페이지별 url 연결 해주는거
+
 function App() {
   return (
     <Routes>
