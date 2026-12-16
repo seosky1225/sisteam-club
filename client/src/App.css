@@ -1318,3 +1318,12 @@ img{
     color: #1d1d1f;
     opacity: 1;
 }
+
+@media (max-width: 768px) {
+    .hero h1,
+    .activity h2,
+    .recruit h2 {
+        color: #1d1d1f !important;
+        opacity: 1 !important;
+    }
+}
