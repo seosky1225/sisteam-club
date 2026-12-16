@@ -1312,3 +1312,9 @@ img{
   background: #ff3b30;
   color: white;
 }
+
+.logo,
+.hero h1 {
+    color: #1d1d1f;
+    opacity: 1;
+}
