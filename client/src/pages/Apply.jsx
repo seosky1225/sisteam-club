@@ -150,7 +150,6 @@ function Apply() {
           >
             지원서 제출
           </button>
-/*시발*/
         </form>
 
       </div>
