@@ -1327,3 +1327,26 @@ img{
         opacity: 1 !important;
     }
 }
+
+/* 지원서 페이지 글자색 수정 */
+.apply-card {
+    color: #1d1d1f !important;
+}
+
+.apply-card h1,
+.apply-card label,
+.apply-card p {
+    color: #1d1d1f !important;
+}
+
+.apply-card input,
+.apply-card textarea {
+    color: #1d1d1f !important;
+    -webkit-text-fill-color: #1d1d1f;
+}
+
+.apply-card input::placeholder,
+.apply-card textarea::placeholder {
+    color: #888 !important;
+    -webkit-text-fill-color: #888;
+}
